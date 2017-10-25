@@ -5,4 +5,5 @@ This is a project to track barometric pressure and temp over a period of time.  
 ### Bad Temperature readings
   I've seen a lot of inaccurate temp readings.  I might have damaged the sensor while soldering it to the board.
 
-### Automate output to a graph.  Right now I take the individual files and combine them into a single monthly file, which I then import into an excel spreadsheet.  I then graph the information.  I'd like to create a method to automate this and maybe put it into a webpage
+### Automate output to a graph.  
+  Right now I take the individual files and combine them into a single monthly file, which I then import into an excel spreadsheet.  I then graph the information.  I'd like to create a method to automate this and maybe put it into a webpage
